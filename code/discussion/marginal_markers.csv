@@ -1,0 +1,317 @@
+"problem","class","term","estimate","z_value"
+"ale","Michele Caballone","SoundBs_DescendingIntervallicStd",-0.144807198955535,-3.86314119743294
+"ale","Davide Perez","Harmony_Chords_Grouping_2T_Per",0.149358751311581,3.76134924594267
+"ale","Niccolò Jommelli","Score_AbsoluteIntervallicTrimDiff",0.122164273347988,3.6671986726199
+"ale","Michele Caballone","Score_IntervalsPerfectDesc_Per",-0.082653269324209,-3.66271450322969
+"ale","Davide Perez","SoundVa_DescendingIntervallicStd",-0.111949830615376,-3.48382658224183
+"ale","Niccolò Jommelli","Score_Degree3_Per_relative",-0.129533507146428,-3.4745669113343
+"ale","Baldassare Galuppi","PartVoice_Spe_avg_abs_step_0.25",-0.111939066657981,-3.4010895813235
+"ale","Domenico Natale Sarro","Harmony_Key_V_PercentageMeasures",-0.115738124728178,-3.38154426327821
+"ale","Niccolò Jommelli","Harmony_Chords_Grouping_1D_PerTime",-0.132050544070856,-3.36303472572948
+"ale","Davide Perez","PartVnII_Degree5_Per_relative",-0.125141022016262,-3.31735184174234
+"ale","Niccolò Jommelli","Score_Degree6_Per_relative",0.104868516145941,3.29504555885062
+"ale","Baldassare Galuppi","PartBs_Degree1_Per_relative",-0.116429157778953,-3.29028965865392
+"ale","Niccolò Jommelli","PartBs_DynGradQuarters",0.161666456459929,3.19681366793486
+"ale","Baldassare Galuppi","Harmony_Chords_Grouping_2T_PerTime",-0.106184986707698,-3.19324390570458
+"ale","Davide Perez","PartVa_DynMean",0.159244511449831,3.17408545493226
+"ale","Davide Perez","PartBs_Degree6_Per_relative",-0.123399136706014,-3.16352219625857
+"ale","Baldassare Galuppi","Harmony_Chords_Grouping_1D_PerTime",0.118386676732861,3.0770845332714
+"ale","Davide Perez","Score_Degree1_Per_relative",0.0932811664910076,3.06093237069391
+"ale","Niccolò Jommelli","Harmony_Chord_V_PerTime",-0.125739248017745,-3.02876908362611
+"ale","Baldassare Galuppi","SoundBs_Ambitus",0.121532490804384,2.98170298467355
+"ale","Davide Perez","PartVa_RhythmIntQuarters",-0.115837619183571,-2.95788436266679
+"ale","Davide Perez","PartVnII_Degree1_Per_relative",0.121777479948103,2.9292386710451
+"ale","Davide Perez","Harmony_Key_Modulatory_vi",-0.136262106462297,-2.91991201075337
+"ale","Domenico Natale Sarro","PartVoice_RhythmIntQuarters",0.103390425926821,2.89177156431923
+"ale","Michele Caballone","PartVa_Degree7_Per_relative",-0.123738946718467,-2.89092865153882
+"ale","Baldassare Galuppi","Score_IntervalP4_Per",0.0882275290169588,2.87128973043581
+"ale","Baldassare Galuppi","PartVnII_DottedRhythmQuarters",0.153914820621509,2.86885662030944
+"ale","Davide Perez","PartVoice_VoicePresence",0.134642118860126,2.86806644083796
+"ale","Baldassare Galuppi","PartVnII_DescendingIntervallicMean",0.0780129305577411,2.85789664831252
+"ale","Domenico Natale Sarro","Score_IntervalA1_Per",-0.0899804561954515,-2.84771684671023
+"ale","Niccolò Jommelli","SoundVoice_IntervalP.8_Per",0.122604091095458,2.83935858815992
+"ale","Domenico Natale Sarro","FamilyVoice_Ambitus",-0.10342996630657,-2.82461678533107
+"ale","Davide Perez","PartBs_Degree2_Per_relative",-0.115123875797075,-2.82394464570934
+"ale","Davide Perez","PartVa_DynMean_weighted",0.128761018157696,2.82313072252499
+"ale","Baldassare Galuppi","Score_Degree1_Per_relative",-0.0877246497556864,-2.79646722546997
+"ale","Michele Caballone","PartVnII_Spe_avg_abs_step_0.25",0.0731057317098136,2.7936729847066
+"ale","Domenico Natale Sarro","SoundBs_Intervalm2_Per",-0.0899990521288204,-2.77569381456293
+"ale","Niccolò Jommelli","Harmony_Chords_Grouping_2T_PerTime",0.0930198742469689,2.72537522675181
+"ale","Niccolò Jommelli","PartBs_Degree1_Per_relative",0.0957058101458262,2.70154697214076
+"ale","Davide Perez","Score_AbsoluteIntervallicTrimDiff",-0.0723053769326484,-2.69450787900027
+"ale","Davide Perez","SoundVa_IntervalP.4_Per",0.120510670418879,2.68125130590465
+"ale","Niccolò Jommelli","Score_IntervalP4_Per",-0.0826009365829189,-2.67630906563395
+"ale","Michele Caballone","PartVnI_Spe_avg_abs_step_0.25",0.0792676732820262,2.66352039520026
+"ale","Baldassare Galuppi","PartBs_Degreeb3_Per_relative",0.151675280472362,2.63780028836776
+"ale","Baldassare Galuppi","PartBs_Degree4_Per_relative",0.118127855441525,2.6375366407366
+"ale","Davide Perez","Harmony_Chords_Grouping_2T_PerTime",0.0841060809885095,2.61254567151309
+"ale","Michele Caballone","PartBs_DynGradQuarters",-0.11869513989171,-2.60796453857456
+"ale","Davide Perez","Score_Degree3_Per_relative",0.0956036949635943,2.60060929831218
+"ale","Davide Perez","PartVnII_DynGrad",0.114442311013316,2.59769939003226
+"ale","Davide Perez","PartBs_Degree5_Per_relative",0.103318493337094,2.58990108319112
+"ale","Davide Perez","SoundVa_IntervalM3_Per",0.111483221842135,2.5867752912945
+"ale","Domenico Natale Sarro","Score_RhythmIntQuarters",0.0735332948584809,2.56325675204885
+"ale","Baldassare Galuppi","SoundVa_DescendingIntervallicStd",0.0823530867758514,2.55089867483748
+"ale","Gaetano Maria Schiassi","Harmony_Additions_4_6_64",-0.0860370108328749,-2.52513662556146
+"ale","Gaetano Maria Schiassi","Score_Degree.4_Per_relative",0.0747085014699494,2.51824886187696
+"ale","Gaetano Maria Schiassi","PartVnI_IntervalP.8_Per",0.0809196548308198,2.50104023834655
+"ale","Michele Caballone","PartVnI_DensityQuarters",0.0869045908257875,2.4886400479764
+"ale","Baldassare Galuppi","Score_Degree3_Per_relative",0.0929154907505737,2.48577026462044
+"ale","Davide Perez","PartBs_RhythmIntQuarters",-0.0985638956453112,-2.46881404317969
+"ale","Niccolò Jommelli","PartVa_RhythmIntQuarters",0.100852166641462,2.46036078572718
+"ale","Davide Perez","PartVa.PartBs_Texture",0.115718916418055,2.44897920915728
+"ale","Baldassare Galuppi","SoundBs_HighestNoteIndex",0.11765186412417,2.42617800030001
+"ale","Michele Caballone","PartVnII.PartBs_Texture",0.104677079724735,2.42493968614035
+"ale","Niccolò Jommelli","PartVoice_Degree2_Per_relative",-0.116076322101166,-2.42194135687548
+"ale","Michele Caballone","Score_DynMean_weighted",0.0890519674528527,2.42118297343311
+"ale","Davide Perez","PartVnI_IntervalM2_Per",-0.0858879683761879,-2.40949027724853
+"ale","Niccolò Jommelli","PartVnII_RhythmIntQuarters",-0.118539824932936,-2.39852116047731
+"ale","Baldassare Galuppi","PartVnII_Intervalm.6_Per",-0.112566901092384,-2.39816107670614
+"ale","Gaetano Maria Schiassi","SoundVa_IntervalsMinorDesc_Per",-0.0578303566579275,-2.39271777203043
+"ale","Davide Perez","PartVnI_IntervalM.2_Per",-0.081798324857717,-2.39177001311767
+"ale","Niccolò Jommelli","Harmony_Key_iii_PercentageMeasures",-0.136314485008414,-2.38942352399423
+"ale","Niccolò Jommelli","PartVa_Spe_avg_abs_step_1.0",0.092753517242158,2.38135177247496
+"ale","Davide Perez","SoundVa_Intervalm.6_Per",0.122262685484608,2.37613095127736
+"ale","Domenico Natale Sarro","Score_IntervalP4_Per",0.0623845877608605,2.36471626892706
+"ale","Domenico Natale Sarro","PartVnII_DynGrad",-0.0804378444173422,-2.36215881986831
+"ale","Niccolò Jommelli","SoundVa_IntervalM.2_Per",0.0959384223073032,2.359949292038
+"ale","Niccolò Jommelli","Harmony_Numerals_Applied_Per",0.0877331551685599,2.35968505278964
+"ale","Michele Caballone","dum_Scoring_obI.obII.hnI.hnII.sop.vnI.vnII.va.bs",0.104645609698382,2.35053656832054
+"ale","Davide Perez","FamilyVoice_Density",0.0775523442097198,2.33976347324335
+"ale","Domenico Natale Sarro","PartVnII.PartBs_Texture",-0.0866206064746605,-2.33975890338096
+"ale","Davide Perez","PartVnII_IntervalP.4_Per",0.0910524577873252,2.33339735890368
+"ale","Niccolò Jommelli","PartBs_Spe_avg_abs_step_2.0",0.096678566867342,2.33055494687916
+"ale","Davide Perez","Harmony_Chords_Grouping_2rel_PerTime",-0.106442536473391,-2.32768932917887
+"ale","Domenico Natale Sarro","SoundVa_IntervalA1_Per",-0.086955551409518,-2.32357597457864
+"ale","Michele Caballone","PartVnI_IntervallicSkewness",0.0750614075103893,2.32102894134448
+"ale","Niccolò Jommelli","Score_HighestNoteIndex",0.116290174241316,2.30069892121364
+"ale","Gaetano Maria Schiassi","SoundBs_LargestSemitonesAsc",-0.0686553488163464,-2.28236026115657
+"ale","Michele Caballone","Score_DynMean",0.111602305260724,2.27030812969007
+"ale","Michele Caballone","SoundBs_DescendingIntervallicMean",0.0744536232626861,2.26915287422381
+"ale","Domenico Natale Sarro","SoundVa_IntervallicSkewness",0.0708390811293404,2.26667739491012
+"ale","Davide Perez","Score_Degree2_Per_relative",-0.0768514692451688,-2.26534135727487
+"ale","Baldassare Galuppi","SoundVa_LowestNoteIndex",-0.110755842141848,-2.24657485022914
+"ale","Baldassare Galuppi","PartVoice_SyllabicRatio",-0.102989381609371,-2.23461090288095
+"ale","Michele Caballone","PartBs_Spe_avg_abs_step_2.0",-0.0756028200833111,-2.22487859499421
+"ale","Domenico Natale Sarro","PartBs_DynGradQuarters",-0.0813300338450282,-2.21981909387279
+"ale","Gaetano Maria Schiassi","SoundBs_IntervallicSkewness",-0.0723633106101761,-2.21927945602406
+"ale","Domenico Natale Sarro","Harmony_Applied_V_Per",0.100017682302333,2.20665839218364
+"ale","Davide Perez","Harmony_Chords_Grouping_2SD_Per",-0.0857757925775153,-2.19421754824162
+"ale","Domenico Natale Sarro","dum_Instrumentation_vn.va.bs",0.0715168549146485,2.18959806631562
+"ale","Baldassare Galuppi","PartVnI_Degree5_Per_relative",0.103310275580811,2.18816357291631
+"ale","Davide Perez","PartVnII_Degree6_Per_relative",-0.0947043909740279,-2.17362997068288
+"ale","Michele Caballone","FamilyVoice_HighestNoteIndex",0.105122032844813,2.16715727888405
+"ale","Niccolò Jommelli","Score_IntervalA1_Per",0.0788614595895216,2.16348444197533
+"ale","Baldassare Galuppi","PartVoice_Degree3_Per_relative",0.0986601308702456,2.16342285892567
+"ale","Niccolò Jommelli","PartBs_RhythmIntQuarters",0.0898939127466931,2.15885627072774
+"ale","Michele Caballone","SoundBs_AbsoluteIntervallicTrimDiff",-0.0786411871979148,-2.15766299376107
+"ale","Michele Caballone","SoundVa_AscendingIntervallicStd",-0.0637544205116505,-2.15419136488323
+"ale","Niccolò Jommelli","SoundBs_IntervalM.7_Per",-0.105024881225705,-2.13967197465972
+"ale","Michele Caballone","SoundVa_IntervalP.4_Per",-0.0819536552661723,-2.13710944329836
+"ale","Niccolò Jommelli","Harmony_Chord_types_dim",0.0798234533757229,2.13558513072861
+"ale","Davide Perez","SoundVoice_IntervalsMinorAsc_Per",0.0793178195743942,2.1352872365381
+"ale","Domenico Natale Sarro","Harmony_Chords_Grouping_2MED_PerTime",0.102518295946137,2.13448498666275
+"ale","Michele Caballone","Score_AbsoluteIntervallicTrimDiff",-0.0579904676359725,-2.13297251522789
+"ale","Michele Caballone","PartVa_Degree6_Per_relative",-0.0908994545799908,-2.13074482590478
+"ale","Niccolò Jommelli","PartVnII_IntervalM9_Per",0.113017211433103,2.1062719260909
+"ale","Baldassare Galuppi","Score_IntervalsPerfectAsc_Per",0.0479449495246095,2.10531944787025
+"ale","Baldassare Galuppi","Harmony_Key_IV_PercentageMeasures",-0.103330612989263,-2.10119235807634
+"ale","Davide Perez","Score_RhythmIntQuarters",-0.0742958548548496,-2.09890761283951
+"ale","Baldassare Galuppi","dum_TimeSignature_X4.4",-0.0820899653808348,-2.09425365922593
+"ale","Gaetano Maria Schiassi","Harmony_Chord_types_7th",0.0670728313934315,2.08945020760324
+"ale","Gaetano Maria Schiassi","SoundBs_HighestNoteIndex",-0.0685822507754628,-2.08863563275437
+"ale","Baldassare Galuppi","PartVnII_Intervalm.3_Per",0.0920194828137759,2.08794966631678
+"ale","Michele Caballone","PartVnII_DynGrad",-0.0886660514834185,-2.08472811953628
+"ale","Domenico Natale Sarro","PartVoice_Degree.3_Per_relative",0.08245353884806,2.07987355165283
+"ale","Gaetano Maria Schiassi","Score_Degree3_Per_relative",-0.0574502148777346,-2.06969930625051
+"ale","Gaetano Maria Schiassi","PartVnI_IntervalsPerfectDesc_Per",0.0533163506446707,2.06196692030694
+"ale","Baldassare Galuppi","Harmony_Numerals_ii_PerTime",0.0801418237362691,2.05839373332439
+"ale","Baldassare Galuppi","SoundVoice_LeapsAsc_Per",-0.0561323584776362,-2.05180802933446
+"ale","Michele Caballone","PartVoice_RhythmIntQuarters",-0.0857098290325208,-2.05148292535376
+"ale","Michele Caballone","SoundVoice_IntervallicSkewness",0.0695096262421139,2.03831107816156
+"ale","Michele Caballone","dum_TimeSignature_X4.4",0.0754975505704155,2.03429994246036
+"ale","Davide Perez","SoundVoice_IntervalsMajorAll_Per",-0.0686356849623848,-2.02535668753812
+"ale","Niccolò Jommelli","PartVa_Spe_avg_abs_step_2.0",0.088617745682807,2.01506430680656
+"ale","Niccolò Jommelli","PartVoice_Degree6_Per_relative",0.0936638291602372,2.01238993597978
+"ale","Niccolò Jommelli","PartVnII_Ambitus",0.0805110682606126,2.00871338618271
+"ale","Baldassare Galuppi","dum_Tempo_Andante",0.110086225983936,2.00504381949801
+"ale","Davide Perez","SoundVoice_AscendingIntervallicStd",-0.0556614180173337,-2.00471730855387
+"ale","Baldassare Galuppi","Score_DynMean",-0.100021715670681,-2.00308160571148
+"ale","Niccolò Jommelli","PartVa_Degree5_Per_relative",-0.0813896583812226,-2.00293621323069
+"ale","Gaetano Maria Schiassi","FamilyVoice_Ambitus",-0.0665196579465972,-2.00256540938152
+"ale","Michele Caballone","PartVnI_IntervalsPerfectDesc_Per",-0.0600475957716015,-1.99940359128739
+"ale","Michele Caballone","PartVnII_IntervalsPerfectDesc_Per",-0.0592961599939503,-1.99656866872149
+"ale","Niccolò Jommelli","PartVa.PartBs_Texture",-0.0964972314280163,-1.98957655791274
+"ale","Gaetano Maria Schiassi","PartVnI_DescendingIntervallicMean",-0.0469321789671397,-1.98817854287173
+"ale","Davide Perez","Harmony_Key_vi_PercentageMeasures",-0.0937812184995578,-1.98205104834719
+"ale","Domenico Natale Sarro","Harmony_Key_ii_PercentageMeasures",0.0925926836418417,1.98088938390694
+"ale","Gaetano Maria Schiassi","PartVnI_Degree.4_Per_relative",0.0744270782280958,1.9724632704838
+"ale","Gaetano Maria Schiassi","SoundVoice_Intervald5_Per",0.0849912503011568,1.96173941519788
+"ale","Niccolò Jommelli","SoundVoice_Intervald1_Per",0.095460223206464,1.9605531440276
+"binary",NA,"PartBs_DynMean",0.170809320156166,3.31746597505363
+"binary",NA,"PartVa_Degree3_Per_relative",-0.155123540891213,-3.3165659122365
+"binary",NA,"Harmony_Numerals_I_Per",0.0927774527427932,3.26343018329451
+"binary",NA,"PartBs_Degree3_Per_relative",-0.137014300113926,-3.18965318479204
+"binary",NA,"Harmony_Chords_Grouping_2T_Per",0.122184272100653,3.01459413057183
+"binary",NA,"Score_IntervalP.8_Per",-0.0833142926637432,-2.84879284502768
+"binary",NA,"SoundVa_IntervalM3_Per",0.116891467079908,2.82711216257207
+"binary",NA,"Harmony_Chords_Grouping_1rm_PerTime",-0.144907755752717,-2.80650719880644
+"binary",NA,"PartBs_Degree6_Per_relative",-0.122858286835247,-2.80155745926083
+"binary",NA,"PartBs_Degree1_Per_relative",0.0978620962411774,2.77600709759265
+"binary",NA,"PartVnII_DescendingIntervallicMean",-0.0887734362317599,-2.75611291673815
+"binary",NA,"PartVnI_IntervalM.2_Per",-0.105385454861871,-2.72728552194791
+"binary",NA,"Score_AbsoluteIntervallicStd",-0.0593000440992249,-2.7228828975996
+"binary",NA,"PartVnII_Degree5_Per_relative",-0.119836665734893,-2.66214924866568
+"binary",NA,"Score_AbsoluteIntervallicTrimDiff",-0.0728555458020554,-2.63399523987154
+"binary",NA,"Harmony_Chords_Grouping_2SD_Per",-0.105446557104135,-2.5568450004509
+"binary",NA,"PartBs_Degree2_Per_relative",-0.115089826397187,-2.54904822974212
+"binary",NA,"SoundBs_Ambitus",-0.111132448752841,-2.54181008242115
+"binary",NA,"Harmony_Key_iii_PercentageMeasures",-0.136416159848436,-2.45351014850351
+"binary",NA,"Score_IntervalP4_Per",-0.0799392622677971,-2.34790879643374
+"binary",NA,"SoundVa_Intervalm.6_Per",0.118173771289132,2.31199406034007
+"binary",NA,"PartBs_Degree5_Per_relative",0.097478275629399,2.30877265029661
+"binary",NA,"Score_Degree2_Per_relative",-0.0848012972223446,-2.30400467648404
+"binary",NA,"PartVnII_IntervalM3_Per",0.104587384573494,2.25587259019765
+"binary",NA,"Score_Degree.4_Per_relative",-0.076902648226357,-2.23943550631514
+"binary",NA,"SoundBs_HighestNoteIndex",-0.105012945182113,-2.19736517329285
+"binary",NA,"PartVnII_Degree2_Per_relative",-0.101821775098651,-2.13771334904957
+"binary",NA,"PartVnI_Degree6_Per_relative",-0.0962237431673184,-2.13172183420872
+"binary",NA,"Harmony_Chord_types_major.triad",0.0692981154288381,2.12299997342741
+"binary",NA,"PartVnII_DottedRhythmQuarters",-0.102312854852175,-2.10756778040617
+"binary",NA,"PartBs_DynMean_weighted",0.0989760815755724,2.07636953498497
+"binary",NA,"PartVoice_Degree1_Per_relative",0.0964128159809694,2.04428626220964
+"binary",NA,"PartVa_RhythmIntQuarters",-0.0975890465171997,-2.04422858350358
+"binary",NA,"PartVnI_Degree1_Per_relative",0.0986826326310274,2.03344499501776
+"binary",NA,"PartVnII_Degree1_Per_relative",0.0923609999035662,2.0266865951377
+"binary",NA,"PartVa_Degree5_Per_relative",0.0897372015296125,2.02135518322499
+"binary",NA,"PartVnI_Intervalm6_Per",-0.109841316689703,-2.01359646686846
+"binary",NA,"SoundVa_IntervalP.4_Per",0.0893925874021449,2.00717480074698
+"binary",NA,"Score_DescendingIntervallicStd",-0.0531193084121639,-1.9886670273778
+"binary",NA,"SoundVa_AscendingIntervallicStd",-0.063258330160972,-1.97251873082358
+"binary",NA,"PartVnII_IntervalP.4_Per",0.0842536319684493,1.96967172915702
+"binary",NA,"SoundBs_IntervalP11_Per",0.091420952581358,1.96789651293186
+"binary",NA,"PartVnI_IntervalM3_Per",0.0912959328769,1.96266785960565
+"multi","Baldassare Galuppi","Score_DynMean",-0.140525473069214,-3.77168801558735
+"multi","Johann Adolph Hasse","dum_FamilyScoring_ww.voice.str",0.143545443898734,3.72007875174764
+"multi","Baldassare Galuppi","SoundVa_IntervalP.8_Per",0.0972808008167902,3.58225869594999
+"multi","Baldassare Galuppi","PartBs_DynMean",-0.154155325874295,-3.52985905167756
+"multi","Baldassare Galuppi","PartBs_DescendingIntervallicStd",0.109840429929723,3.47281379520042
+"multi","Baldassare Galuppi","PartBs_Degree3_Per_relative",0.139846591007115,3.44152335221666
+"multi","Johann Christian Bach","Score_LowestNoteIndex",0.12601610123122,3.29351643440518
+"multi","Johann Adolph Hasse","Presence_of_fl",0.134790882018329,3.27139564578355
+"multi","Gaetano Latilla","PartVnI_DynMean_weighted",0.135114340464665,3.26506400891044
+"multi","Baldassare Galuppi","SoundVa_DescendingIntervallicStd",0.0869712786263278,3.23855257004842
+"multi","Johann Christian Bach","PartVnII_HighestNoteIndex",-0.124183778854404,-3.15353278412825
+"multi","Baldassare Galuppi","Score_DynMean_weighted",-0.111635567597867,-3.11782162039592
+"multi","Baldassare Galuppi","Score_Degree3_Per_relative",0.113337008574592,3.05365294699654
+"multi","Johann Adolph Hasse","SoundVa_DescendingIntervallicMean",0.0776933319507754,3.04494882762287
+"multi","Baldassare Galuppi","PartBs_IntervalM6_Per",0.143979819015026,3.03587022045711
+"multi","Johann Adolph Hasse","PartVa_Degree1_Per_relative",-0.107935363233855,-3.00336212493206
+"multi","Baldassare Galuppi","PartVa_Degree3_Per_relative",0.124286867492045,2.90138925899385
+"multi","Baldassare Galuppi","Harmony_Chord_V7_Per",-0.117093774701693,-2.89016523757805
+"multi","Johann Christian Bach","PartVa_Degree1_Per_relative",0.0949721261994707,2.85697238768586
+"multi","Johann Adolph Hasse","dum_Instrumentation_fl.ob.vn.va.bs",0.116306080445921,2.85566437219738
+"multi","Baldassare Galuppi","Score_LowestNoteIndex",-0.133052583657461,-2.84460733609401
+"multi","Baldassare Galuppi","SoundVa_LowestNoteIndex",-0.127478512531557,-2.82189604832108
+"multi","Giovanni Battista Mele","PartBs_RhythmIntQuarters",0.0797970221586519,2.82117482990898
+"multi","Gaetano Latilla","Score_SyllabicRatio",0.118604649124214,2.81932817908611
+"multi","Giovanni Battista Mele","PartBs_SoundingDensityQuarters",0.0758037018916891,2.80638792349674
+"multi","Gaetano Latilla","Score_DynMean",0.0941571595483381,2.79535807527743
+"multi","Johann Adolph Hasse","PartVnII_Intervalm.3_Per",-0.106940563517183,-2.76535752221074
+"multi","Baldassare Galuppi","SoundBs_IntervalP.8_Per",0.0748140336372604,2.76498558265554
+"multi","Johann Adolph Hasse","SoundVa_DescendingIntervallicStd",-0.0744397744373703,-2.75615567174089
+"multi","Johann Adolph Hasse","SoundVa_IntervalM.2_Per",0.0859476295746002,2.73232129020772
+"multi","Johann Adolph Hasse","dum_Instrumentation_vn.va.bs",-0.0972078497930683,-2.7275188282997
+"multi","Johann Adolph Hasse","PartVa_Degree2_Per_relative",0.110585897715116,2.71983484746524
+"multi","Johann Adolph Hasse","SoundVoice_StepwiseMotionAll_Per",0.0590236967262468,2.71811609674442
+"multi","Johann Adolph Hasse","Harmony_HarmonicRhythm",0.109625495124729,2.71368661097007
+"multi","Gaetano Latilla","RepriseInstruction",-0.112025535959258,-2.70359466620281
+"multi","Johann Adolph Hasse","Harmony_HarmonicRhythmQuarters",0.0781337277047617,2.70126807948596
+"multi","Gaetano Latilla","PartVnI_Degree1_Per_relative",0.0946194922864308,2.67899915464291
+"multi","Giovanni Battista Mele","dum_TimeSignature_X4.4",0.0824957158559054,2.61613940320755
+"multi","Giovanni Battista Mele","PartVoice_VoicePresence",-0.0952483828344464,-2.5803764039992
+"multi","Johann Christian Bach","PartVa_Degree2_Per_relative",-0.0809606567576985,-2.56514374714205
+"multi","Baldassare Galuppi","PartVnI_IntervalP8_Per",-0.10090354833822,-2.55668516860979
+"multi","Johann Adolph Hasse","SoundVa_IntervalP4_Per",-0.096199642685056,-2.54130335751226
+"multi","Johann Adolph Hasse","PartVnII_RhythmIntQuarters",0.104821239863435,2.5341908323175
+"multi","Johann Adolph Hasse","SoundVa_IntervalsMinorDesc_Per",0.0654010770006473,2.50175908928239
+"multi","Johann Christian Bach","Score_RhythmIntQuarters",-0.0741133990111158,-2.48259940171303
+"multi","Gaetano Latilla","PartBs_AbsoluteIntervallicTrimDiff",0.0882141368539408,2.47594374477862
+"multi","Johann Adolph Hasse","PartVoice_IntervalsDiminishedDesc_Per",-0.0855082613865209,-2.45994135626132
+"multi","Baldassare Galuppi","Measures",0.102461419829924,2.45425752851701
+"multi","Johann Adolph Hasse","RepriseInstruction",0.106713715061198,2.44639551323047
+"multi","Giovanni Battista Mele","SoundVa_LowestNoteIndex",0.0828666219104797,2.42282349961725
+"multi","Johann Adolph Hasse","PartBs_IntervalP5_Per",0.104257139624214,2.40294657692158
+"multi","Johann Christian Bach","PartVoice_Degree5_Per_relative",0.0876644110638277,2.38727985300895
+"multi","Johann Adolph Hasse","SoundVa_IntervalP.8_Per",-0.0624264025431727,-2.36526616701223
+"multi","Baldassare Galuppi","Score_Degree2_Per_relative",0.0762729344879394,2.36380075002329
+"multi","Johann Adolph Hasse","PartVa_Degree6_Per_relative",0.0946376136436941,2.34801814083202
+"multi","Johann Christian Bach","Harmony_HarmonicRhythm",-0.0756639810925601,-2.33883855494377
+"multi","Johann Christian Bach","PartVoice_AscendingIntervals_Per",-0.0629478832197213,-2.33418431841563
+"multi","Baldassare Galuppi","PartVnI_DottedRhythmQuarters",0.0997634172040563,2.32371445393052
+"multi","Giovanni Battista Mele","PartVa_Degree4_Per_relative",0.0824931845008883,2.3224073555702
+"multi","Gaetano Latilla","PartVoice_DottedRhythmQuarters",0.0922629219038935,2.321398413408
+"multi","Giovanni Battista Mele","Score_LowestNoteIndex",0.0812327879784433,2.31562452414554
+"multi","Johann Christian Bach","Harmony_Chord_ii7_PerTime",-0.0888105889617209,-2.30266943115433
+"multi","Johann Adolph Hasse","SoundBs_IntervalA1_Per",0.0850754394473056,2.29947545547709
+"multi","Johann Christian Bach","SoundVoice_IntervalP1_Per",0.06552074629007,2.28276938107826
+"multi","Baldassare Galuppi","PartVoice_Degree2_Per_relative",0.0951422190899048,2.27543344986791
+"multi","Giovanni Battista Mele","Score_SoundingDensityQuarters",0.0635255978435732,2.27270409278511
+"multi","Johann Adolph Hasse","SoundVoice_IntervalsMajorAll_Per",0.0650249796875868,2.26850782809144
+"multi","Johann Adolph Hasse","PartVoice_Intervald.5_Per",-0.0926185363629392,-2.2476465675226
+"multi","Johann Christian Bach","PartVoice_Degree.4_Per_relative",-0.079143661922734,-2.23441565123716
+"multi","Johann Christian Bach","SoundVoice_DescendingIntervallicStd",-0.0541527783096616,-2.23390043068659
+"multi","Johann Christian Bach","PartBs_DescendingIntervallicStd",-0.0644432985610524,-2.22744153337392
+"multi","Giovanni Battista Mele","PartVoice_Degree.4_Per_relative",0.0841012064682659,2.22208677715925
+"multi","Baldassare Galuppi","PartBs_Degreeb3_Per_relative",0.107380370862434,2.21819687508954
+"multi","Johann Christian Bach","PartVa_Degree3_Per_relative",-0.0818179133824204,-2.21597111938661
+"multi","Johann Adolph Hasse","PartVnII_DescendingIntervallicStd",0.0567359530906079,2.213471847737
+"multi","Giovanni Battista Mele","Harmony_Additions_4_6_64",-0.0736953494920765,-2.21026650811255
+"multi","Giovanni Battista Mele","PartVnII_Spe_avg_abs_step_0.25",0.0642658122450368,2.19838128304238
+"multi","Johann Adolph Hasse","Harmony_Chords_Grouping_2T_PerTime",-0.0711124067474135,-2.19766609738492
+"multi","Giovanni Battista Mele","Score_Degree4_Per_relative",0.0620473121196715,2.19712457000795
+"multi","Johann Adolph Hasse","PartVnI_Degree4_Per_relative",0.086793468849531,2.1826630592388
+"multi","Baldassare Galuppi","PartVnII_Degree4_Per_relative",-0.094768697252916,-2.18262455629876
+"multi","Baldassare Galuppi","Harmony_Key_Modulatory_V",-0.0808553663577191,-2.17257507059887
+"multi","Baldassare Galuppi","FamilyVoice_Density",-0.0736300880047342,-2.16512347679748
+"multi","Giovanni Battista Mele","PartVnI_IntervalsAugmentedAsc_Per",0.0721907458015865,2.15849344459187
+"multi","Johann Christian Bach","Score_DynMean",-0.0643123391182576,-2.15849058152075
+"multi","Johann Adolph Hasse","Score_RhythmIntQuarters",0.0674418885617825,2.15447716031598
+"multi","Johann Christian Bach","PartBs_Degree1_Per_relative",0.0641106339939075,2.14824578618447
+"multi","Johann Christian Bach","PartBs_RhythmIntQuarters",-0.0766707143365451,-2.13996584616
+"multi","Baldassare Galuppi","PartVnI_Degree4_Per_relative",-0.0868428489453873,-2.13700963195373
+"multi","Baldassare Galuppi","SoundVa_IntervalP4_Per",0.0818075420462718,2.13540760182129
+"multi","Giovanni Battista Mele","PartVnII_RhythmIntQuarters",0.070265252015653,2.13490189048821
+"multi","Johann Christian Bach","PartVnI_DottedRhythmQuarters",-0.068328650357482,-2.13410845253803
+"multi","Baldassare Galuppi","PartVnI_Degree1_Per_relative",-0.0820451183218417,-2.12847711766306
+"multi","Giovanni Battista Mele","SoundVa_IntervalsMinorDesc_Per",-0.0482642254431156,-2.12648664130173
+"multi","Johann Adolph Hasse","PartBs_IntervalP.5_Per",0.0886115154944298,2.11646721208115
+"multi","Johann Adolph Hasse","dum_TimeSignature_X2.2",0.0859331128017763,2.11490520748475
+"multi","Gaetano Latilla","Harmony_Key_Modulatory_V",0.068984322915538,2.10758176618473
+"multi","Johann Christian Bach","SoundBs_SoundingDensity",-0.0642404935240348,-2.1013217366689
+"multi","Gaetano Latilla","PartVoice_Intervald1_Per",0.0941918451034889,2.09937058634862
+"multi","Johann Adolph Hasse","PartVoice_Degree5_Per_relative",-0.0841401596842195,-2.09838070571115
+"multi","Baldassare Galuppi","Harmony_Chords_Grouping_2SD_PerTime",0.0737885295072709,2.09763260505166
+"multi","Baldassare Galuppi","SoundVa_IntervalM6_Per",0.0926549972100622,2.09394262582392
+"multi","Johann Adolph Hasse","Harmony_Key_V_PercentageMeasures",-0.0788057900133432,-2.09122434814767
+"multi","Johann Adolph Hasse","SoundVoice_DescendingIntervals_Per",0.0573117906297738,2.0893125692526
+"multi","Baldassare Galuppi","Score_Degree4_Per_relative",-0.0653082826323474,-2.0870691941066
+"multi","Gaetano Latilla","Harmony_Chord_ii7_PerTime",0.092387346645725,2.06766299801209
+"multi","Gaetano Latilla","PartVnI_Degree6_Per_relative",-0.0769548156019581,-2.06760196024258
+"multi","Baldassare Galuppi","Score_IntervalP.8_Per",0.0535411276481492,2.05249875043361
+"multi","Baldassare Galuppi","PartVnI_DynMean_weighted",-0.0908918561911087,-2.04044122264134
+"multi","Giovanni Battista Mele","Score_RhythmIntQuarters",0.0566872181743741,2.03649323185128
+"multi","Giovanni Battista Mele","SoundBs_IntervalP.8_Per",-0.0448261276917959,-2.03559045302588
+"multi","Gaetano Latilla","Score_HighestNoteIndex",0.0834359096954298,2.03505413666331
+"multi","Johann Adolph Hasse","SoundVoice_IntervalP1_Per",-0.061267134838424,-2.03473632115518
+"multi","Johann Adolph Hasse","PartVoice_IntervalP.8_Per",0.075829174435583,2.02866137494107
+"multi","Giovanni Battista Mele","Score_DynMean_weighted",-0.0566659190473883,-2.02588546843117
+"multi","Gaetano Latilla","PartVoice_IntervalsDiminishedDesc_Per",0.0690863799334187,2.02360036019494
+"multi","Johann Adolph Hasse","PartVoice_Degree.5_Per_relative",-0.0851077380409824,-2.01475904261298
+"multi","Johann Adolph Hasse","PartBs_StepwiseMotionAll_Per",0.0512326393966108,2.01293521944694
+"multi","Baldassare Galuppi","SoundBs_Intervalm6_Per",0.0887794084718288,2.00780391894994
+"multi","Johann Christian Bach","SoundVoice_IntervalsPerfectAll_Per",0.0515525160278576,2.00772126154046
+"multi","Baldassare Galuppi","PartVnI_AbsoluteIntervallicStd",-0.0495423001357664,-2.0032615347916
+"multi","Johann Christian Bach","SoundVoice_IntervalP.5_Per",-0.0651184342547245,-2.00061939538545
+"multi","Baldassare Galuppi","Harmony_Key_iii_PercentageMeasures",0.104900844942056,1.99632087320197
+"multi","Johann Adolph Hasse","Harmony_Chords_Grouping_1sd_Per",-0.0672267141843638,-1.98710378789311

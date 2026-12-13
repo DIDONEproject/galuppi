@@ -1,0 +1,9 @@
+.DS_Store
+*.log
+
+# Raw feature extraction, not distributed (see README)
+code/extraction_*.csv
+
+# Created by a render
+code/galuppi_cache/
+code/galuppi_files/
