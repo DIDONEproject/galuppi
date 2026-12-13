@@ -14,7 +14,7 @@ editor_options:
 
 ```{r setup, include = FALSE}
 # Chunks marked cache = TRUE are cached, and cache.extra rebuilds them all
-# when methods.R or a cleaned corpus changes.
+# when methods.R, a cleaned corpus, or aria_names.csv changes.
 # md5 hashes of the inputs behind the reported numbers:
 # gp.csv 055832928ba4fe1d7b257d4cc581d186
 # gp_multi.csv bd742ea4064f7e5658a5a4a91d0b4997
@@ -23,7 +23,8 @@ editor_options:
 knitr::opts_chunk$set(
   echo = TRUE, cache = FALSE, autodep = TRUE, cache.lazy = FALSE,
   cache.extra = c(methods.R = tools::md5sum("methods.R"),
-                  tools::md5sum(c("gp.csv", "gp_multi.csv", "gp_ale.csv")))
+                  tools::md5sum(c("gp.csv", "gp_multi.csv", "gp_ale.csv",
+                                  "aria_names.csv")))
 )
 ```
 
