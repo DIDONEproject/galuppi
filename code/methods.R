@@ -917,6 +917,15 @@ screen_exemplars <- function(signif, raw, aria_names) {
 ## Plots
 {
 
+# Transparent plot, panel, and legend backgrounds for every figure
+bg_transparent <- function() {
+
+  theme(plot.background = element_rect(fill = "transparent", colour = NA),
+        panel.background = element_rect(fill = "transparent"),
+        legend.background = element_rect(fill = "transparent"))
+
+}
+
 # Print the logistic ridge coefficients as percent changes in odds, adding
 # horizontal CIs.
 logis_ridge_ci_plot <- function(ci_df) {
@@ -945,7 +954,8 @@ logis_ridge_ci_plot <- function(ci_df) {
          y = paste0("Percent change in odds of Perez over Galuppi\n",
                     "(per 1-SD increase in each standardised predictor)")
     ) +
-    theme_bw()
+    theme_bw() +
+    bg_transparent()
 
 }
 
@@ -983,6 +993,7 @@ mult_ridge_ci_plot <- function(ci_df, ncol = 2) {
                     "geometric-mean baseline\n(per 1-SD increase in each ",
                     "standardised predictor)")) +
     theme_bw() +
+    bg_transparent() +
     theme(axis.text.y = element_text(size = 7))
 
 }
@@ -1039,6 +1050,7 @@ plot_marker_correlates <- function(corr_df, threshold = 0.8, ncol = 3) {
     facet_wrap(~marker, scales = "free_y", ncol = ncol) +
     labs(x = NULL, y = "Absolute correlation with the selected marker") +
     theme_bw() +
+    bg_transparent() +
     theme(legend.position = "top",
           axis.text.y = element_text(size = 7))
 
@@ -1064,6 +1076,7 @@ plot_probs_kde <- function(kde_df, rug_df, arias_df, xlab, facet = NULL,
     guides(fill = guide_legend(order = 1), colour = guide_legend(order = 1),
            linetype = guide_legend(order = 2)) +
     theme_bw() +
+    bg_transparent() +
     theme(legend.position = "bottom", legend.box = legend_box)
 
   # The screening figure gets one panel per problem, each on its own y scale

@@ -19,12 +19,13 @@ editor_options:
 # gp.csv 055832928ba4fe1d7b257d4cc581d186
 # gp_multi.csv bd742ea4064f7e5658a5a4a91d0b4997
 # gp_ale.csv 21c02e92dd45ed67a9b38a859a55f14b
-# methods.R b96e48cfed09fb26df69cc8291b96509
+# methods.R 7221b5f53d70c95aad75de12be52987c
 knitr::opts_chunk$set(
   echo = TRUE, cache = FALSE, autodep = TRUE, cache.lazy = FALSE,
   cache.extra = c(methods.R = tools::md5sum("methods.R"),
                   tools::md5sum(c("gp.csv", "gp_multi.csv", "gp_ale.csv",
-                                  "aria_names.csv")))
+                                  "aria_names.csv"))),
+  dev.args = list(bg = "transparent")
 )
 ```
 
@@ -920,7 +921,8 @@ mcoefs_plot <- ggplot(mcoefs, aes(x = pct, xmin = pct_low, xmax = pct_up,
        x = paste0("Percent change in the probability ratio\nto the ",
                   "geometric-mean baseline (per 1-SD\nincrease in each ",
                   "standardised predictor)")) +
-  theme_bw()
+  theme_bw() +
+  bg_transparent()
 mcoefs_plot
 
 # Saved at the text width so the fonts match the paper
@@ -1176,7 +1178,8 @@ if (file.exists("coverage_slopes.csv")) {
     scale_x_discrete(labels = c("Binary", expression(italic("Alessandro")),
                                 expression(italic("Demofoonte")))) +
     labs(x = NULL, y = NULL) +
-    theme_bw()
+    theme_bw() +
+    bg_transparent()
   print(cov_plot)
   ggsave("../imgs/coverage.pdf", plot = cov_plot, width = 6.5, height = 5)
 
